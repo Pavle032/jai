@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Јелисавета AI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-dot"></div>
+          <span>JAI Chat</span>
+        </div>
+        <button id="new-chat-btn" class="secondary-btn" type="button">Новый чат</button>
+        <p class="hint">Базовый провайдер: YandexGPT. Можно переключиться на DeepSeek.</p>
+      </aside>
+
+      <main class="chat-panel">
+        <header class="chat-header">
+          <h1>Чат с AI</h1>
+          <div class="model-row">
+            <label for="provider-select">Провайдер:</label>
+            <select id="provider-select">
+              <option value="yandex" selected>YandexGPT</option>
+              <option value="deepseek">DeepSeek</option>
+            </select>
+            <p>Модель: <span id="model-label">yandexgpt</span></p>
+          </div>
+        </header>
+
+        <section id="messages" class="messages" aria-live="polite"></section>
+
+        <form id="chat-form" class="chat-form">
+          <textarea
+            id="prompt-input"
+            rows="1"
+            maxlength="8000"
+            placeholder="Введите сообщение..."
+            required
+          ></textarea>
+          <button id="send-btn" type="submit">Отправить</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
